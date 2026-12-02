@@ -1,0 +1,15 @@
+# binaries
+/bin/
+*.exe
+*.test
+
+# coverage
+coverage.out
+coverage.html
+
+# env / local
+.env
+.env.local
+.DS_Store
+.idea/
+.vscode/

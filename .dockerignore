@@ -1,0 +1,9 @@
+.git
+.idea
+.vscode
+bin
+coverage.out
+coverage.html
+docs/**/*.md
+**/*_test.go
+**/testdata
